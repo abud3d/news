@@ -2,7 +2,7 @@
   "provider": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/",
   "timezone": "Asia/Riyadh",
-  "updated_at": "2026-12-28T22:58:13+00:00",
+  "updated_at": "2026-12-29T20:27:56+00:00",
   "indices": {},
   "markets": {
     "TASI": {
@@ -45,33 +45,33 @@
     },
     "brent": {
       "symbol": "BZ=F",
-      "price": 88.06999969482422,
-      "change_percent": -3.0066115255276338,
+      "price": 86.97000122070312,
+      "change_percent": -3.527454521742759,
       "currency": "USD",
-      "timestamp": "2026-12-28T05:00:00+00:00",
+      "timestamp": "2026-12-29T05:00:00+00:00",
       "source": "Yahoo Finance (query1.finance.yahoo.com)",
       "history": [
-        93.9000015258789,
         90.6500015258789,
         90.80000305175781,
-        88.06999969482422
+        90.1500015258789,
+        86.97000122070312
       ]
     },
     "gold": {
       "symbol": "GC=F",
-      "price": 3607.0,
-      "change_percent": -1.0886541723597887,
+      "price": 3555.10009765625,
+      "change_percent": -1.3321861369109094,
       "currency": "USD",
-      "timestamp": "2026-12-28T05:00:00+00:00",
+      "timestamp": "2026-12-29T05:00:00+00:00",
       "source": "Yahoo Finance (query1.finance.yahoo.com)",
       "history": [
-        3607.300048828125,
         3618.60009765625,
         3646.699951171875,
-        3607.0
+        3603.10009765625,
+        3555.10009765625
       ],
-      "gram24_sar_estimate": 434.8790357739042,
-      "gram21_sar_estimate": 380.51915630216615,
+      "gram24_sar_estimate": 428.6217084969401,
+      "gram21_sar_estimate": 375.04399493482254,
       "conversion_note": "تقديري قبل المصنعية؛ تحويل على أساس 3.75 ريال لكل دولار"
     }
   }
